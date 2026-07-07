@@ -1,0 +1,339 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\areas\\admin\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\areas\\admin\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\category.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\wwwroot\\js\\category.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\product.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\wwwroot\\js\\product.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\order.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\wwwroot\\js\\order.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\covertype.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\wwwroot\\js\\covertype.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\company.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\wwwroot\\js\\company.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\areas\\customer\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\areas\\customer\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ED01EA-505E-A4D9-7E84-F15ADAEAE5EC}|ecomm.Models\\ecomm.Models.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm.models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ED01EA-505E-A4D9-7E84-F15ADAEAE5EC}|ecomm.Models\\ecomm.Models.csproj|solutionrelative:ecomm.models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ED01EA-505E-A4D9-7E84-F15ADAEAE5EC}|ecomm.Models\\ecomm.Models.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm.models\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ED01EA-505E-A4D9-7E84-F15ADAEAE5EC}|ecomm.Models\\ecomm.Models.csproj|solutionrelative:ecomm.models\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ED01EA-505E-A4D9-7E84-F15ADAEAE5EC}|ecomm.Models\\ecomm.Models.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm.models\\orderheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ED01EA-505E-A4D9-7E84-F15ADAEAE5EC}|ecomm.Models\\ecomm.Models.csproj|solutionrelative:ecomm.models\\orderheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94ED01EA-505E-A4D9-7E84-F15ADAEAE5EC}|ecomm.Models\\ecomm.Models.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm.models\\sharecarttoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94ED01EA-505E-A4D9-7E84-F15ADAEAE5EC}|ecomm.Models\\ecomm.Models.csproj|solutionrelative:ecomm.models\\sharecarttoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\areas\\customer\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\areas\\customer\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\areas\\customer\\controllers\\allorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\areas\\customer\\controllers\\allorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|d:\\asp.net core\\ecomm_practice_new\\ecomm_practice_3rd\\ecomm_practice_3rd\\areas\\customer\\controllers\\sharecartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAD6FD4-C2D2-30B3-C3BE-CA59996B0BFA}|ecomm_practice_3rd\\ecomm_practice_3rd.csproj|solutionrelative:ecomm_practice_3rd\\areas\\customer\\controllers\\sharecartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "ecomm_practice_3rd\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T05:48:10.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Admin\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Areas\\Admin\\Controllers\\CompanyController.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Admin\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "ecomm_practice_3rd\\Areas\\Admin\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:44:16.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "ecomm_practice_3rd\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:44:10.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "order.js",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\order.js",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\wwwroot\\js\\order.js",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\order.js",
+              "RelativeToolTip": "ecomm_practice_3rd\\wwwroot\\js\\order.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-03T05:00:59.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "covertype.js",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\covertype.js",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\wwwroot\\js\\covertype.js",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\covertype.js",
+              "RelativeToolTip": "ecomm_practice_3rd\\wwwroot\\js\\covertype.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-03T05:00:56.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "company.js",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\company.js",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\wwwroot\\js\\company.js",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\company.js",
+              "RelativeToolTip": "ecomm_practice_3rd\\wwwroot\\js\\company.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-03T05:00:55.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "category.js",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\category.js",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\wwwroot\\js\\category.js",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\category.js",
+              "RelativeToolTip": "ecomm_practice_3rd\\wwwroot\\js\\category.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-03T05:00:49.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "product.js",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\product.js",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\wwwroot\\js\\product.js",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\wwwroot\\js\\product.js",
+              "RelativeToolTip": "ecomm_practice_3rd\\wwwroot\\js\\product.js",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-30T12:43:16.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ecomm_practice_3rd\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T16:30:43.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderDetails.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm.Models\\OrderDetails.cs",
+              "RelativeDocumentMoniker": "ecomm.Models\\OrderDetails.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm.Models\\OrderDetails.cs",
+              "RelativeToolTip": "ecomm.Models\\OrderDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T10:40:12.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm.Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "ecomm.Models\\ShoppingCart.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm.Models\\ShoppingCart.cs",
+              "RelativeToolTip": "ecomm.Models\\ShoppingCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T10:38:34.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderHeader.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm.Models\\OrderHeader.cs",
+              "RelativeDocumentMoniker": "ecomm.Models\\OrderHeader.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm.Models\\OrderHeader.cs",
+              "RelativeToolTip": "ecomm.Models\\OrderHeader.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA0wC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T10:38:24.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Program.cs",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Program.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Program.cs",
+              "RelativeToolTip": "ecomm_practice_3rd\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T06:31:36.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "ecomm_practice_3rd\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAIUBAAAAAAAAAAAowKIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T16:43:23.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AllOrder.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Customer\\Controllers\\AllOrder.cs",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Areas\\Customer\\Controllers\\AllOrder.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Customer\\Controllers\\AllOrder.cs",
+              "RelativeToolTip": "ecomm_practice_3rd\\Areas\\Customer\\Controllers\\AllOrder.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T16:42:56.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Customer\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Areas\\Customer\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Customer\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ecomm_practice_3rd\\Areas\\Customer\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAN8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T16:41:58.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ShareCartController.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Customer\\Controllers\\ShareCartController.cs",
+              "RelativeDocumentMoniker": "ecomm_practice_3rd\\Areas\\Customer\\Controllers\\ShareCartController.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm_practice_3rd\\Areas\\Customer\\Controllers\\ShareCartController.cs",
+              "RelativeToolTip": "ecomm_practice_3rd\\Areas\\Customer\\Controllers\\ShareCartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T16:40:19.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ShareCartToken.cs",
+              "DocumentMoniker": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm.Models\\ShareCartToken.cs",
+              "RelativeDocumentMoniker": "ecomm.Models\\ShareCartToken.cs",
+              "ToolTip": "D:\\ASP.NET CORE\\ecomm_practice_New\\ecomm_practice_3rd\\ecomm.Models\\ShareCartToken.cs",
+              "RelativeToolTip": "ecomm.Models\\ShareCartToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T16:39:51.184Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+﻿@* @using Microsoft.Extensions.Options
+@model ecomm.Models.ViewModel.ShoppingCartVM
+@inject IOptions<ecomm.Utility.StripeSetting> Stripe;
+<form method="post">
+    <br />
+    <div class="backgroundWhiteBorder">
+        <div class="container">
+            <div class="card">
+                <div class="card-header bg-dark text-light ml-0 row container">
+                    <div class="col-6">
+                        <i class="fa fa-shopping-cart"></i> &nbsp;
+                        Order Summary
+                    </div>
+                    <div class="col-6 text-right">
+                        <a asp-action="Index" class="btn btn-outline-info btn-sm">Back to Cart</a>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="container rounded p-2">
+                        <div class="row">
+                            <div class="col-12 col-lg-6 pb-4">
+                                <div class="row">
+                                    <h4 class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-info">PickUp Details:</span>
+                                    </h4>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-3">
+                                        <label>Name</label>
+                                    </div>
+                                    <div class="col-9">
+                                        <input type="text" class="form-control" asp-for="@Model.OrderHeader.Name" />
+                                    </div>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-3">
+                                        <label>Phone</label>
+                                    </div>
+                                    <div class="col-9">
+                                        <input type="text" class="form-control" asp-for="@Model.OrderHeader.PhoneNumber" />
+                                    </div>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-3">
+                                        <label>Street Address</label>
+                                    </div>
+                                    <div class="col-9">
+                                        <input type="text" class="form-control" asp-for="@Model.OrderHeader.StreetAddress" />
+                                    </div>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-3">
+                                        <label>City</label>
+                                    </div>
+                                    <div class="col-9">
+                                        <input type="text" class="form-control" asp-for="@Model.OrderHeader.City" />
+                                    </div>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-3">
+                                        <label>State</label>
+                                    </div>
+                                    <div class="col-9">
+                                        <input type="text" class="form-control" asp-for="@Model.OrderHeader.State" />
+                                    </div>
+                                </div>
+                                <div class="row my-1">
+                                    <div class="col-3">
+                                        <label>Postal Code</label>
+                                    </div>
+                                    <div class="col-9">
+                                        <input type="text" class="form-control" asp-for="@Model.OrderHeader.PostalCode" />
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-lg-5 offset-lg-1">
+                                <h4 class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="text-info">Order Summary:</span>
+                                </h4>
+                                <ul class="list-group mb-3">
+                                    @foreach (var list in Model.ListCart)
+                                    {
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <div>
+                                                <h6 class="my-0">@list.Product.Title</h6>
+                                                <small class="text-muted">Quantity:@list.Count</small>
+                                            </div>
+                                            <span class="text-muted">$ @(list.Price* list.Count)</span>
+                                        </li>
+                                    }
+
+                                    <li class="list-group-item d-flex justify-content-between bg-light">
+                                        <small class="text-info">Total (USD)</small>
+                                        <strong class="text-info">$@Model.OrderHeader.OrderTotal</strong>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <div class="row">
+                        <div class="col-12 col-md-8 pt-2">
+                            <p style="color:maroon; font-size:14px;">Estimate Arrival Date: @DateTime.Now.AddDays(7).ToShortDateString() - @DateTime.Now.AddDays(14).ToShortDateString()</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            @{
+                                var orderTotalAmount = Model.OrderHeader.OrderTotal * 100;
+                            }*@
+                            @* <script src="https://js.stripe.com/v3/"></script> *@
+                           @*  <script src="https://checkout.stripe.com/checkout.js"
+                                    class="stripe-button"
+                                    data-key="@Stripe.Value.Publishablekey"
+                                    data-amount="@orderTotalAmount"
+                                    data-name="Book Shopping Project"
+                                    data-description="Get Book For Testing"
+                                    data-locale="auto"
+                                    data-label="Place Order"
+                                    data-allow-remember-me="false"
+                                    data-image="https://stripe.com/img/documentation/checkout/marketplace.png">
+
+
+                            </script>
+                            <script>
+                                var el= document.getElementsByClassName("stripe-button-el");
+                                el[0].style.display="none";
+                            </script>
+                            <button type="submit" value="Place Order" class="btn btn-success form-control">Place Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>IsSelected
+        </div>
+    </div>
+</form>  *@
+
+@using Microsoft.Extensions.Options
+@model ecomm.Models.ViewModel.ShoppingCartVM
+@inject IOptions<ecomm.Utility.StripeSetting> Stripe;
+
+<form method="post">
+    @Html.AntiForgeryToken()
+
+    <!-- ✅ IMPORTANT: Selected items preserve -->
+    @if (ViewBag.SelectedItems != null)
+    {
+        foreach (var id in ViewBag.SelectedItems as List<int>)
+        {
+            <input type="hidden" name="selectedItems" value="@id" />
+        }
+    }
+
+    <br />
+    <div class="backgroundWhiteBorder">
+        <div class="container">
+            <div class="card">
+
+                <div class="card-header bg-dark text-light ml-0 row container">
+                    <div class="col-6">
+                        <i class="fa fa-shopping-cart"></i> Order Summary
+                    </div>
+                    <div class="col-6 text-right">
+                        <a asp-action="Index" class="btn btn-outline-info btn-sm">Back to Cart</a>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <div class="container rounded p-2">
+
+                        <!-- 🔥 LOCATION + SAVED ADDRESS (UNCHANGED) -->
+                        <div class="row pb-3">
+                            <div class="col-12 col-lg-6">
+
+                                <div class="d-flex align-items-center mb-2">
+                                    <div class="form-check mr-3">
+                                        <input class="form-check-input" type="radio" name="locationOption" id="rbPreciseLocation" style="cursor:pointer;">
+                                        <label class="form-check-label text-danger font-weight-bold" for="rbPreciseLocation" style="font-size: 18px; cursor:pointer;">
+                                            Use Precise Location
+                                        </label>
+                                    </div>
+                                    <div id="locationStatus" class="small text-muted ml-2"></div>
+                                </div>
+
+                                <div class="d-flex align-items-center mb-2">
+                                    <label class="text-info mb-0 mr-3" style="font-weight: bold; font-size: 20px;">
+                                        Select Corresponding Address:
+                                    </label>
+                                    <select id="ddlAddress" class="form-control border-info" style="width: auto; min-width: 250px;">
+                                        <option value="0">-- Select Saved Address --</option>
+                                        <option value="1" data-name="Shahid" data-phone="+918352990186" data-street="Chandigarh 22 B" data-city="Mohalli" data-state="Punjab" data-postal="632511">Home</option>
+                                        <option value="2" data-name="Anish" data-phone="+917876887576" data-street="Street No. 5, Phase 1" data-city="Delhi" data-state="Delhi" data-postal="110001">Cousin's Office</option>
+                                        <option value="3" data-name="Arif" data-phone="+917876161542" data-street="House 102, Green Avenue" data-city="Mumbai" data-state="Maharashtra" data-postal="400001">Friend's Place</option>
+                                    </select>
+                                </div>
+
+                                <hr />
+                            </div>
+                        </div>
+
+                        <div class="row">
+
+                            
+                            <div class="col-12 col-lg-6 pb-4">
+                                <h4 class="text-info mb-3">PickUp Details:</h4>
+
+                                <div class="row my-1">
+                                    <div class="col-3"><label>Name</label></div>
+                                    <div class="col-9">
+                                        <input type="text" id="txtName" class="form-control" asp-for="OrderHeader.Name" />
+                                    </div>
+                                </div>
+
+                                <div class="row my-1">
+                                    <div class="col-3"><label>Phone</label></div>
+                                    <div class="col-9">
+                                        <input type="text" id="txtPhone" class="form-control" asp-for="OrderHeader.PhoneNumber" />
+                                    </div>
+                                </div>
+
+                                <div class="row my-1">
+                                    <div class="col-3"><label>Street Address</label></div>
+                                    <div class="col-9">
+                                        <input type="text" id="txtStreet" class="form-control" asp-for="OrderHeader.StreetAddress" />
+                                    </div>
+                                </div>
+
+                                <div class="row my-1">
+                                    <div class="col-3"><label>City</label></div>
+                                    <div class="col-9">
+                                        <input type="text" id="txtCity" class="form-control" asp-for="OrderHeader.City" />
+                                    </div>
+                                </div>
+
+                                <div class="row my-1">
+                                    <div class="col-3"><label>State</label></div>
+                                    <div class="col-9">
+                                        <input type="text" id="txtState" class="form-control" asp-for="OrderHeader.State" />
+                                    </div>
+                                </div>
+
+                                <div class="row my-1">
+                                    <div class="col-3"><label>Postal Code</label></div>
+                                    <div class="col-9">
+                                        <input type="text" id="txtPostal" class="form-control" asp-for="OrderHeader.PostalCode" />
+                                    </div>
+                                </div>
+                            </div>
+
+                          
+                            <div class="col-12 col-lg-5 offset-lg-1">
+                                <h4 class="text-info mb-3">Order Summary:</h4>
+
+                                <ul class="list-group mb-3">
+                                    @foreach (var details in Model.ListCart)
+                                    {
+                                        <li class="list-group-item d-flex justify-content-between">
+                                            <div>
+                                                <h6 class="my-0">@details.Product.Title</h6>
+                                                <small class="text-muted">Quantity: @details.Count</small>
+                                            </div>
+                                            <span class="text-muted">$ @(details.Price* details.Count)</span>
+                                        </li>
+                                    }
+
+                                    <li class="list-group-item d-flex justify-content-between bg-light">
+                                        <small class="text-info">Total (USD)</small>
+                                        <strong class="text-info">$@Model.OrderHeader.OrderTotal</strong>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOOTER -->
+                <div class="card-footer">
+                    <div class="row">
+
+                        <div class="col-12 col-md-8 pt-2">
+                            <p style="color:maroon; font-size:14px;">
+                                Estimate Arrival Date:
+                                @DateTime.Now.AddDays(7).ToShortDateString()
+                                -
+                                @DateTime.Now.AddDays(14).ToShortDateString()
+                            </p>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            @{
+                                var orderTotalAmount = Model.OrderHeader.OrderTotal * 100;
+                            }
+
+                            <script src="https://js.stripe.com/v3/"></script>
+                            <script src="https://checkout.stripe.com/checkout.js"
+                                    class="stripe-button"
+                                    data-key="@Stripe.Value.Publishablekey"
+                                    data-amount="@orderTotalAmount"
+                                    data-name="Book Shopping Project"
+                                    data-description="Order Payment"
+                                    data-locale="auto">
+                            </script>
+
+                            <script>
+                                var el = document.getElementsByClassName("stripe-button-el");
+                                 el[0].style.display = "none";
+                                
+                            </script>
+
+                            <div class="row">
+                                <div class="col-8">
+                                    <button type="submit" class="btn btn-success form-control">
+                                        Place Order
+                                    </button>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</form>
+
+<div class="modal fade" id="scannerModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center" style="background-color: #1a1a1a; color: white; border: 1px solid #0dcaf0;">
+            <div class="modal-header border-0">
+                <h5 class="modal-title text-info">Scan & Pay (Demo Mode)</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img src="~/images/scanner.png" class="img-fluid mb-3" style="max-width: 250px; border: 2px solid #0dcaf0; border-radius: 10px;" />
+                <p class="fs-5">Scan this QR to pay: <strong>$@Model.OrderHeader.OrderTotal</strong></p>
+
+                <div id="scanStatus" class="mt-3">
+                    <p class="text-info animate-pulse">Waiting for payment detection...</p>
+                </div>
+            </div>
+            <div class="modal-footer border-0 justify-content-center">
+                <button type="button" class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">Back to Summary</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 🔥 YOUR ORIGINAL SCRIPT (UNCHANGED) -->
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            // --- OLD CODE (UNTOUCHED) ---
+            var originalData = {
+                name: $('#txtName').val(),
+                phone: $('#txtPhone').val(),
+                street: $('#txtStreet').val(),
+                city: $('#txtCity').val(),
+                state: $('#txtState').val(),
+                postal: $('#txtPostal').val()
+            };
+
+            $('#rbPreciseLocation').click(function () {
+                var $radio = $(this);
+                if ($radio.data('waschecked') == true) {
+                    $radio.prop('checked', false).data('waschecked', false);
+                    restoreOriginalData();
+                    $('#locationStatus').text("");
+                }
+                else {
+                    $radio.data('waschecked', true);
+                    $('#locationStatus').html('<i class="fa fa-spinner fa-spin"></i> Fetching...');
+                    if (navigator.geolocation) {
+                        navigator.geolocation.getCurrentPosition(function (position) {
+                            var lat = position.coords.latitude;
+                            var lon = position.coords.longitude;
+                            $('#txtStreet').val("Live Location: https://maps.google.com/?q=" + lat + "," + lon);
+                            $('#txtCity').val("GPS Detected");
+                            $('#txtState').val("Current Region");
+                            $('#locationStatus').html("<span class='text-success'>Location Linked!</span>");
+                            $('#ddlAddress').val("0");
+                        });
+                    }
+                }
+            });
+
+            $('#ddlAddress').change(function () {
+                var selected = $(this).find(':selected');
+
+                if ($(this).val() != "0") {
+                    $('#rbPreciseLocation').prop('checked', false).data('waschecked', false);
+                    $('#locationStatus').text("");
+
+                    $('#txtName').val(selected.data('name'));
+                    $('#txtPhone').val(selected.data('phone'));
+                    $('#txtStreet').val(selected.data('street'));
+                    $('#txtCity').val(selected.data('city'));
+                    $('#txtState').val(selected.data('state'));
+                    $('#txtPostal').val(selected.data('postal'));
+                }
+                else {
+                    restoreOriginalData();
+                }
+            });
+
+            function restoreOriginalData() {
+                $('#txtName').val(originalData.name);
+                $('#txtPhone').val(originalData.phone);
+                $('#txtStreet').val(originalData.street);
+                $('#txtCity').val(originalData.city);
+                $('#txtState').val(originalData.state);
+                $('#txtPostal').val(originalData.postal);
+            }
+            // --- END OF OLD CODE ---
+
+
+            // ✅ NEW SCANNER LOGIC (ADDED BELOW)
+            var scannerModal = document.getElementById('scannerModal');
+            if (scannerModal) {
+                scannerModal.addEventListener('shown.bs.modal', function () {
+                    var statusText = document.getElementById('scanStatus');
+
+                    // Acting: 3 second baad detection message
+                    setTimeout(function() {
+                        if(statusText) {
+                            statusText.innerHTML = '<h4 class="text-warning">Scanning QR...</h4>';
+                        }
+                    }, 3000);
+
+                    // Acting: 6 second baad automatic confirmation redirect
+                    setTimeout(function() {
+                        if(statusText) {
+                            statusText.innerHTML = '<h4 class="text-success">Payment Confirmed!</h4>';
+                        }
+
+                        // Redirect to controller with selected ID
+                        window.location.href = '/Customer/Cart/ProcessDemoPayment?id=' + @Model.OrderHeader.Id;
+                    }, 6000);
+                });
+            }
+        });
+    </script>
+}

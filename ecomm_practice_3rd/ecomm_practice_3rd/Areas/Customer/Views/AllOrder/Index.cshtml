@@ -1,0 +1,31 @@
+﻿<div class="container p-3">
+    <div class="row pt-4">
+        <div class="col-12">
+            <h2 class="text-primary text-center">ALL ORDER</h2>
+        </div>
+    </div>
+
+    <br />
+    <table id="tblData" class="table table-bordered table-striped table-hover" style="width:100%">
+        <thead>
+            <tr class="table-secondary">
+                <th>Order ID</th>
+                <th>Date</th>
+                <th>Name</th>
+                <th>Total Amount</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tfoot class="table-light">
+            <tr>
+                <th colspan="3" style="text-align:right">Grand Total:</th>
+                <th id="grandTotal"></th>
+                <th></th>
+            </tr>
+        </tfoot>
+    </table>
+</div>
+
+@section Scripts {
+    <script src="~/js/order.js"></script>
+}

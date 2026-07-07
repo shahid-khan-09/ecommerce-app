@@ -1,0 +1,68 @@
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.deps.json
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.runtimeconfig.json
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.pdb
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.csproj.AssemblyReference.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.AssemblyInfoInputs.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.AssemblyInfo.cs
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.csproj.CoreCompileInputs.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.Da.478B37D7.Up2Date
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\refint\ecomm.DataAccess.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.pdb
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.genruntimeconfig.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ref\ecomm.DataAccess.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.deps.json
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.runtimeconfig.json
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.pdb
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.Models.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.Models.pdb
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.csproj.AssemblyReference.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.AssemblyInfoInputs.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.AssemblyInfo.cs
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.csproj.CoreCompileInputs.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.Da.478B37D7.Up2Date
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\refint\ecomm.DataAccess.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.pdb
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.genruntimeconfig.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ref\ecomm.DataAccess.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.deps.json
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.runtimeconfig.json
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.pdb
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.csproj.AssemblyReference.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.AssemblyInfoInputs.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.AssemblyInfo.cs
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.csproj.CoreCompileInputs.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.Da.478B37D7.Up2Date
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\refint\ecomm.DataAccess.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.pdb
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.genruntimeconfig.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ref\ecomm.DataAccess.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.deps.json
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.runtimeconfig.json
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.DataAccess.pdb
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\bin\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.csproj.AssemblyReference.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.AssemblyInfoInputs.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.AssemblyInfo.cs
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.csproj.CoreCompileInputs.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.Da.478B37D7.Up2Date
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\refint\ecomm.DataAccess.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.pdb
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ecomm.DataAccess.genruntimeconfig.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.DataAccess\obj\Debug\net10.0\ref\ecomm.DataAccess.dll

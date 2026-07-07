@@ -1,0 +1,131 @@
+﻿@model IEnumerable<ecomm.Models.OrderHeader>
+
+<div class="container p-3">
+    <div class="row pt-4">
+        <div class="col-12 text-center">
+            <h2 class="text-primary">DateWise Order</h2>
+        </div>
+    </div>
+
+    @* Search Filters Section *@
+    <form method="get" asp-action="DateWiseOrder" id="searchForm">
+        <div class="row bg-light p-3 border rounded shadow-sm">
+            <div class="col-md-3">
+                <label>From :</label>
+                <input type="date" name="fromDate" id="fromDate" value="@ViewBag.FromDate" class="form-control" />
+            </div>
+            <div class="col-md-3">
+                <label>ToDate :</label>
+                <input type="date" name="toDate" id="toDate" value="@ViewBag.ToDate" class="form-control" />
+            </div>
+            <div class="col-md-3">
+                <label>Status :</label>
+                <select name="status" id="status" class="form-select">
+                    <option value="Please Select Status" selected="@(ViewBag.Status == "Please Select Status")">Please Select Status</option>
+                    <option value="Pending" selected="@(ViewBag.Status == "Pending")">Pending</option>
+                    <option value="Approved" selected="@(ViewBag.Status == "Approved")">Approved</option>
+                    <option value="Cancelled" selected="@(ViewBag.Status == "Cancelled")">Cancelled</option>
+                    <option value="Rejected" selected="@(ViewBag.Status == "Rejected")">Rejected</option>
+                </select>
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+        </div>
+    </form>
+
+    <hr style="border-top: 2px solid #bbb;" />
+
+    <table id="tblDateWiseData" class="table table-bordered table-striped table-hover" style="width:100%">
+        <thead>
+            <tr class="table-secondary">
+                <th>Order ID</th>
+                <th>Date</th>
+                <th>Name</th>
+                <th>Total Amount</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Id</td>
+                    <td>@item.OrderDate.ToShortDateString()</td>
+                    <td>@item.ApplicationUser.Name</td>
+                    <td>@item.OrderTotal.ToString("0.00")</td>
+                    <td class="text-center">
+                        <a href="/Customer/AllOrder/Details/@item.Id" class="btn btn-success text-white">
+                            Order Details
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $('#tblDateWiseData').DataTable({
+                "pageLength": 10,
+                "responsive": true
+            });
+
+            // 1. Submit Validation (Jab user button dabaye)
+            $("#searchForm").submit(function (e) {
+                var from = $("#fromDate").val();
+                var to = $("#toDate").val();
+                var status = $("#status").val();
+
+                if (!from || !to || status === "Please Select Status") {
+                    alert("Please select From Date, To Date, and Status first!");
+                    e.preventDefault();
+                    return false;
+                }
+            });
+
+            // Instant Date Validation (Jab ToDate change ho)
+            //
+            $("#toDate").on("change", function () {
+                var startDate = $("#fromDate").val();
+                var endDate = $(this).val();
+
+                if (startDate && endDate) {
+                    var sDate = new Date(startDate);
+                    var eDate = new Date(endDate);
+
+                    sDate.setHours(0, 0, 0, 0);
+                    eDate.setHours(0, 0, 0, 0);
+
+                    if (sDate > eDate) {
+                        alert("To Date must be greater than or equal to From Date");
+                        $(this).val(""); // Galat date ko clear kar dega
+                    }
+                }
+            });
+
+            // Agar user FromDate baad mein change kare jo ToDate se badi ho jaye
+            $("#fromDate").on("change", function () {
+                var startDate = $(this).val();
+                var endDate = $("#toDate").val();
+
+                if (startDate && endDate) {
+                    var sDate = new Date(startDate);
+                    var eDate = new Date(endDate);
+
+                    sDate.setHours(0, 0, 0, 0);
+                    eDate.setHours(0, 0, 0, 0);
+
+                    if (sDate > eDate) {
+                        alert("From Date cannot be greater than To Date");
+                        $(this).val("");
+                    }
+                }
+            });
+        });
+    </script>
+}

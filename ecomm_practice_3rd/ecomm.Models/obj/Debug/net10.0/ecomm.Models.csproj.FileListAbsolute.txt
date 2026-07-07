@@ -1,0 +1,48 @@
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.deps.json
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.csproj.AssemblyReference.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.AssemblyInfoInputs.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.AssemblyInfo.cs
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.csproj.CoreCompileInputs.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\refint\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ref\ecomm.Models.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.deps.json
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.pdb
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.csproj.AssemblyReference.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.AssemblyInfoInputs.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.AssemblyInfo.cs
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.csproj.CoreCompileInputs.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\refint\ecomm.Models.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.pdb
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ref\ecomm.Models.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.deps.json
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.csproj.AssemblyReference.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.AssemblyInfoInputs.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.AssemblyInfo.cs
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.csproj.CoreCompileInputs.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\refint\ecomm.Models.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ref\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.deps.json
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\bin\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.csproj.AssemblyReference.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.AssemblyInfoInputs.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.AssemblyInfo.cs
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.csproj.CoreCompileInputs.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\refint\ecomm.Models.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ecomm.Models.pdb
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Models\obj\Debug\net10.0\ref\ecomm.Models.dll

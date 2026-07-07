@@ -1,0 +1,150 @@
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery\dist\jquery.min.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\js\covertype.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\favicon.ico
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\js\order.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery\dist\jquery.slim.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery\dist\jquery.slim.min.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery-validation\LICENSE.md
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery\dist\jquery.min.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery-validation\dist\additional-methods.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\js\home.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery\LICENSE.txt
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\js\product.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\js\company.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\js\category.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\js\site.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\css\site.css
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\js\user.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery\dist\jquery.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\jquery\dist\jquery.slim.min.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm_practice_3rd\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\images\products\1843f73c-d350-43c6-b99e-2b21536423d2.png
+wwwroot\images\products\809ac2d6-7b72-4a8b-b250-1960a294ff3a.webp
+wwwroot\images\products\8fdadcec-6722-4e6d-a10f-960f7671413b.jpg
+wwwroot\images\products\a0c689a9-1f3c-4f2c-8562-a78fe3c41621.jpg
+wwwroot\images\products\a81eecdc-5a09-48ef-b334-b9339343a3f1.jpg
+wwwroot\images\products\b0f70174-446f-4755-8970-48553f78659b.jpg
+wwwroot\images\products\c1b40c6d-bc36-41d5-b69a-60d60aab48c1.webp
+wwwroot\images\products\c92379d9-fb54-40a9-90e7-3e99d213e366.png
+wwwroot\images\products\e3285bf2-146b-40ea-9b60-7cee23d139ee.png
+wwwroot\images\sanu.jpeg
+wwwroot\images\scanner.png
+wwwroot\js\category.js
+wwwroot\js\company.js
+wwwroot\js\covertype.js
+wwwroot\js\home.js
+wwwroot\js\order.js
+wwwroot\js\product.js
+wwwroot\js\site.js
+wwwroot\js\user.js
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map

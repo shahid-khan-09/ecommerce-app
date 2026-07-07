@@ -1,0 +1,95 @@
+﻿@model IEnumerable<ecomm.Models.Product>
+@if (ViewBag.SharedCartToken != null)
+{
+    <div style="background: linear-gradient(90deg, #0f4c4c, #165757);
+                            border-left: 4px solid #20c997;
+                            border-radius: 8px;
+                            padding: 16px 22px;
+                            margin-bottom: 20px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: space-between;
+                            flex-wrap: wrap;
+                            gap: 12px;">
+        <div style="display:flex; align-items:center; gap:12px; color:#a8e6cf;">
+            <i class="fas fa-gift" style="font-size:24px; color:#20c997;"></i>
+            <div>
+                <strong style="font-size:15px;">Cart Invitation!</strong><br />
+                <span style="font-size:13px;">
+                    <strong>@ViewBag.SharedByUser</strong> ne aapke saath apni cart share ki hai.
+                </span>
+            </div>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="/Customer/ShareCart/View/@ViewBag.SharedCartToken"
+               style="background: linear-gradient(135deg, #20c997, #17a589);
+                                  color: #fff;
+                                  border: none;
+                                  border-radius: 6px;
+                                  padding: 8px 20px;
+                                  font-size: 14px;
+                                  font-weight: 600;
+                                  text-decoration: none;
+                                  display: inline-flex;
+                                  align-items: center;
+                                  gap: 8px;">
+                <i class="fas fa-shopping-cart"></i> Accept Cart Invitation
+            </a>
+
+        </div>
+    </div>
+}
+<div class="row pb-3">
+    @foreach (var product in Model)
+    {
+        <div class="col-lg-3 col-md-6">
+            <div class="row p-2">
+                <div class="col-12 p-1" style="border:1px solid #008cba; border-radius: 5px; display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                    <div class="card h-100" style="border:0px;">
+                        <img src="@product.ImageUrl" class="card-img-top rounded" style="height: 350px; object-fit: cover;" />
+                        <div class="card-body">
+                            <div class="pl-1">
+                                <p class="card-title h5"><b style="color:#2c3e50">@product.Title</b></p>
+                                <p class="card-title text-primary">by <b>@product.Author</b></p>
+                            </div>
+                            <div style="padding-left:5px;">
+                                <p>List Price: <strike><b class="">$@product.ListPrice.ToString("0.00")</b></strike></p>
+                            </div>
+                            <div style="padding-left:5px;">
+                                <p style="color:maroon">As low as: <b class="">$@product.Price100.ToString("0.00")</b></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-auto">
+                        <a asp-action="Details" class="btn btn-primary form-control" asp-route-id="@product.Id">Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        $('#btnSendToAdmin').click(function () {
+            var token = '@ViewBag.SharedCartToken';
+
+            if (!token) {
+                alert("Token nahi mila.");
+                return;
+            }
+
+            $.post('/Customer/ShareCart/SendToAdmin', {
+                token: token
+            }, function (res) {
+                if (res.success) {
+                    alert("Aapki cart admin ko send ho gayi!");
+                } else {
+                    alert(res.message || "Kuch error hua.");
+                }
+            }).fail(function () {
+                alert("Server error. Dobara try karein.");
+            });
+        });
+    </script>
+}

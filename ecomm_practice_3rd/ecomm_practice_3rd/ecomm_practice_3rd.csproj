@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <!--<Nullable>enable</Nullable>-->
+	  <NoWarn>$(NoWarn);NU1903;NU1701</NoWarn>
+	  
+	  <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>aspnet-ecomm_practice_3rd-c498afb8-4133-491a-89ae-664fef76f6cf</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+	  <PackageReference Include="AspNet.Security.OAuth.LinkedIn" Version="10.0.0" />
+	  <PackageReference Include="Microsoft.AspNetCore.Authentication.Twitter" Version="10.0.5" />
+     <PackageReference Include="AspNet.Security.OAuth.Instagram" Version="10.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.Facebook" Version="10.0.5" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.Google" Version="10.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="10.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.2" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="10.0.2" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="10.0.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.2" />
+  
+    <PackageReference Include="QRCoder" Version="1.8.0" />
+    <PackageReference Include="Stripe.net" Version="51.1.0" />
+    <PackageReference Include="Twilio" Version="7.14.7" />
+      <!--<PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="10.0.2" />-->
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ecomm.DataAccess\ecomm.DataAccess.csproj" />
+    <ProjectReference Include="..\ecomm.Models\ecomm.Models.csproj" />
+    <ProjectReference Include="..\ecomm.Utility\ecomm.Utility.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\images\products\" />
+  </ItemGroup>
+
+  <ProjectExtensions><VisualStudio><UserProperties appsettings_1json__JsonSchema="https://www.schemastore.org/asmdef.json" /></VisualStudio></ProjectExtensions>
+
+</Project>

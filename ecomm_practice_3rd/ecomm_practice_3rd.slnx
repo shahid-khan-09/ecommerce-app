@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ecomm.DataAccess/ecomm.DataAccess.csproj" />
+  <Project Path="ecomm.Models/ecomm.Models.csproj" />
+  <Project Path="ecomm.Utility/ecomm.Utility.csproj" />
+  <Project Path="ecomm_practice_3rd/ecomm_practice_3rd.csproj" />
+</Solution>

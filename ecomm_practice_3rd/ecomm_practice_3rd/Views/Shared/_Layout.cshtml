@@ -1,0 +1,236 @@
+﻿@using ecomm.Utility
+@inject IHttpContextAccessor httpContextAccessor
+@using Microsoft.AspNetCore.Http
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ecomm_practice_3rd</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ecomm_practice_3rd.styles.css" asp-append-version="true" />
+    @*CSS REF.*@
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.10.16/css/jquery.dataTables.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+    <header>
+        @* Nav color change: Maine 'navbar-light bg-light' ko hata kar 'navbar-dark bg-primary' kiya hai *@
+
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-primary border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            @* Text color ko 'text-white' kiya hai taaki dark background par dikhe *@
+                            <a class="nav-link text-white" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                        </li>
+
+                        @if (User.IsInRole(SD.Role_Admin))
+                        {
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Content Management</a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" asp-area="Admin" asp-controller="Category" asp-action="Index">Category</a>
+                                    <a class="dropdown-item" asp-area="Admin" asp-controller="CoverType" asp-action="Index">CoverType</a>
+                                    <a class="dropdown-item" asp-area="Admin" asp-controller="Product" asp-action="Index">Product</a>
+
+                                    <div class="dropdown-divider"></div>
+                                    <a class="dropdown-item" href="#">Separated link</a>
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">User/Company</a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" asp-area="Admin" asp-controller="Company" asp-action="Index">Company</a>
+                                    <a class="dropdown-item" asp-area="Admin" asp-controller="User" asp-action="Index">User</a>
+                                    <div class="dropdown-divider"></div>
+                                    <a class="dropdown-item" href="#">Separated link</a>
+                                </div>
+                            </li>
+                            
+
+                            <style>
+                                /* Dropdown container */
+                                .dropdown-submenu {
+                                    position: relative;
+                                }
+
+                                    /* Submenu background and visibility */
+                                    .dropdown-submenu > .dropdown-menu {
+                                        display: block !important;
+                                        visibility: hidden;
+                                        opacity: 0;
+                                        max-height: 0;
+                                        overflow: hidden;
+                                        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+                                        transform: translateY(-10px);
+                                        position: relative;
+                                        width: 100%;
+                                        border: none;
+                                        background-color: #ffffff; /* Saffed background */
+                                        margin: 0;
+                                        padding: 0;
+                                        box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+                                    }
+
+                                    /* Jab submenu open ho */
+                                    .dropdown-submenu.open > .dropdown-menu {
+                                        visibility: visible;
+                                        opacity: 1;
+                                        max-height: 600px;
+                                        transform: translateY(0);
+                                        padding: 5px 0;
+                                    }
+
+                                /* Text color fix: Dropdown ke andar ke text ko dark kiya */
+                                .dropdown-menu .dropdown-item {
+                                    color: #ffffff !important;
+                                    background-color: #0d6efd;
+                                    padding: 10px 20px;
+                                }
+
+                                }
+
+                                /* Hover effect */
+                                .dropdown-menu .dropdown-item:hover {
+                                    background-color: #007bff !important;
+                                    color: #ffffff !important;
+                                }
+
+                                /* Arrow rotation */
+                                .dropdown-submenu .fa-chevron-down {
+                                    transition: transform 0.3s ease;
+                                    color: inherit;
+                                }
+
+                                .dropdown-submenu.open .fa-chevron-down {
+                                    transform: rotate(180deg);
+                                }
+                            </style>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown" href="#" role="button">Order Management</a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" asp-area="Customer" asp-controller="AllOrder" asp-action="Index">All Order</a>
+                                    <a class="dropdown-item" asp-area="Customer" asp-controller="AllOrder" asp-action="DateWiseOrder">DateWise Order</a>
+
+                                    <div class="dropdown-divider"></div>
+
+                                    <div class="dropdown-submenu">
+                                        <a class="dropdown-item d-flex justify-content-between align-items-center monthly-btn" href="javascript:void(0)">
+                                            <span>Monthly Order</span>
+                                            <i class="fas fa-chevron-down ms-5" style="margin-left: 50px !important;"></i>
+                                        </a>
+                                        <div class="dropdown-menu">
+                                            <a class="dropdown-item" asp-area="Customer" asp-controller="AllOrder" asp-action="MonthlyOrder" asp-route-month="1">January</a>
+                                            <a class="dropdown-item" asp-area="Customer" asp-controller="AllOrder" asp-action="MonthlyOrder" asp-route-month="2">February</a>
+                                            <a class="dropdown-item" asp-area="Customer" asp-controller="AllOrder" asp-action="MonthlyOrder" asp-route-month="3">March</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item fw-bold" asp-area="Customer" asp-controller="AllOrder" asp-action="MonthlyOrder" asp-route-month="0">All Months</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+                        }
+
+                        @if (User.IsInRole(SD.Role_Employee))
+                        {
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-white" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Content Management</a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" asp-area="Admin" asp-controller="Category" asp-action="Index">Category</a>
+                                    <a class="dropdown-item" asp-area="Admin" asp-controller="CoverType" asp-action="Index">CoverType</a>
+                                    <a class="dropdown-item" asp-area="Admin" asp-controller="Product" asp-action="Index">Product</a>
+
+                                    <div class="dropdown-divider"></div>
+                                    <a class="dropdown-item" href="#">Separated link</a>
+                                </div>
+                            </li>
+                        }
+
+                        @if (httpContextAccessor.HttpContext.Session.GetInt32(SD.Ss_CartSessionCount) != null
+                                                && httpContextAccessor.HttpContext.Session.GetInt32(SD.Ss_CartSessionCount) != 0)
+                        {
+                            var count = httpContextAccessor.HttpContext.Session.GetInt32(SD.Ss_CartSessionCount);
+                            <li>
+                                <a asp-area="Customer" asp-controller="Cart" asp-action="Index"
+                                   class="nav-link text-white">
+                                    <i class="fa fa-shopping-cart"></i>&nbsp; (@count)
+                                </a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li>
+                                <a class="nav-link text-white">
+                                    <i class="fa fa-shopping-cart"></i>&nbsp; (0)
+                                </a>
+                            </li>
+                        }
+                        @if (User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-white"
+                                   asp-area="Customer"
+                                   asp-controller="AllOrder"
+                                   asp-action="Reorder">Reorder</a>
+                            </li>
+                        }
+                    </ul>
+                    <partial name="_LoginPartial" />
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2026 - Book Shoping Project- <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @*JS REF*@
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+    <script src="https://cdn.datatables.net/1.10.16/js/jquery.dataTables.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="https://kit.fontawesome.com/e19c476714.js"></script>
+    @* <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> *@
+    <script>
+        $(document).ready(function () {
+            $('.monthly-btn').on('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                $(this).parent('.dropdown-submenu').toggleClass('open');
+            });
+
+            $(document).on('click', function (e) {
+                if (!$(e.target).closest('.dropdown-submenu').length) {
+                    $('.dropdown-submenu').removeClass('open');
+                }
+            });
+        });
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,48 @@
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.deps.json
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.pdb
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.csproj.AssemblyReference.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.AssemblyInfoInputs.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.AssemblyInfo.cs
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.csproj.CoreCompileInputs.cache
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\refint\ecomm.Utility.dll
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.pdb
+D:\ASP.NET CORE\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ref\ecomm.Utility.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.deps.json
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.pdb
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.csproj.AssemblyReference.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.GeneratedMSBuildEditorConfig.editorconfig
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.AssemblyInfoInputs.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.AssemblyInfo.cs
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.csproj.CoreCompileInputs.cache
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\refint\ecomm.Utility.dll
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.pdb
+D:\aspnetCore2\ecomm_practice_3rd\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ref\ecomm.Utility.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.deps.json
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.pdb
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.csproj.AssemblyReference.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.AssemblyInfoInputs.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.AssemblyInfo.cs
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.csproj.CoreCompileInputs.cache
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\refint\ecomm.Utility.dll
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.pdb
+D:\ASP.NetCore\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ref\ecomm.Utility.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.deps.json
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\bin\Debug\net10.0\ecomm.Utility.pdb
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.csproj.AssemblyReference.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.AssemblyInfoInputs.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.AssemblyInfo.cs
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.csproj.CoreCompileInputs.cache
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\refint\ecomm.Utility.dll
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ecomm.Utility.pdb
+D:\ASP.NET CORE\ecomm_practice_New\ecomm_practice_3rd\ecomm.Utility\obj\Debug\net10.0\ref\ecomm.Utility.dll
