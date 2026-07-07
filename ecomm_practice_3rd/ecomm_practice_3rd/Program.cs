@@ -35,33 +35,15 @@ builder.Services.ConfigureApplicationCookie(options =>
 });
 builder.Services.AddAuthentication().AddFacebook(options =>      //facebook
 {
-    //options.AppId = "983895527694324";
-    //options.AppSecret = "1b072a409d23f97f6aae0541308ea5cd";
     options.AppId = builder.Configuration["Authentication:Facebook:AppId"];
     options.AppSecret = builder.Configuration["Authentication:Facebook:AppSecret"];
 });
 builder.Services.AddAuthentication().AddGoogle(options =>        //google
 {
-    //options.ClientId = "1021884108418-59q02a1gmgr72922ggc4bil020tc40nn.apps.googleusercontent.com";
-    //options.ClientSecret = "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";
     options.ClientId = builder.Configuration["Authentication:Google:ClientId"];
     options.ClientSecret = builder.Configuration["Authentication:Google:ClientSecret"];
 });
 
-//builder.Services.AddAuthentication().AddLinkedIn(options =>    // For LinkedIn
-
-//{
-//    options.ClientId = "77d4v1rcrd7mf7";
-//    options.ClientSecret = "WPL_AP1.0Ppmn0kCZqq7whCy.nNQwPg==";
-//});
-
-
-//builder.Services.AddAuthentication().AddTwitter(options =>       //twitter
-//{
-//    options.ConsumerKey = "cK7x2zwhbdGe4QVQa9dQZqjnJ";
-//    options.ConsumerSecret = "jiIC8jzISM4BUnZzeEiGcg71pU0AfQizAKu7dGnZqCGYUJGBl5";
-//    options.RetrieveUserDetails = true;
-//});
 
 //Session
 builder.Services.AddSession(options =>
